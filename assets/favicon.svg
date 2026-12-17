@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="아라규동앤우동">
+  <rect width="64" height="64" rx="14" fill="#faf6ef"/>
+  <path d="M14 31h36c0 10.5-8.1 19-18 19s-18-8.5-18-19z" fill="#a8322a"/>
+  <path d="M11 31h42" stroke="#1b1a18" stroke-width="3" stroke-linecap="round"/>
+  <path d="M33 14v9M25 16l2 7M41 16l-2 7" stroke="#b0873f" stroke-width="2.4" stroke-linecap="round" opacity="0.85"/>
+</svg>
