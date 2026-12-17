@@ -391,3 +391,31 @@ a:hover { text-decoration: underline; }
   html { scroll-behavior: auto; }
   .btn { transition: none; }
 }
+
+/* ---------- mobile quick bar ---------- */
+.mobile-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+  display: flex; gap: 8px;
+  padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
+  background: rgba(250, 246, 239, 0.96);
+  border-top: 1px solid var(--line);
+  backdrop-filter: blur(8px);
+}
+.mobile-bar-btn {
+  flex: 1 1 0;
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 46px;
+  border-radius: 12px;
+  border: 1px solid #cfc4b0;
+  font-size: 0.95rem; font-weight: 700;
+  color: var(--ink);
+  background: var(--paper);
+}
+.mobile-bar-btn:hover { text-decoration: none; }
+.mobile-bar-btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+body { padding-bottom: 68px; }
+
+@media (min-width: 860px) {
+  .mobile-bar { display: none; }
+  body { padding-bottom: 0; }
+}
