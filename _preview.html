@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>미리보기 (임시)</title>
+<style>
+  html,body{margin:0;background:#cfd3da;font-family:sans-serif;}
+  .row{display:flex;gap:20px;padding:16px;justify-content:center;align-items:flex-start;}
+  figure{margin:0;}
+  figcaption{font-size:12px;color:#333;margin-bottom:6px;font-weight:700;}
+  iframe{border:1px solid #8a8f99;border-radius:20px;background:#fff;display:block;box-shadow:0 10px 30px rgba(0,0,0,.2);}
+</style>
+</head>
+<body>
+<div class="row">
+  <figure><figcaption>iPhone 390 × 844</figcaption><iframe id="f390" src="./" width="390" height="844"></iframe></figure>
+  <figure><figcaption>Android 360 × 800</figcaption><iframe id="f360" src="./" width="360" height="800"></iframe></figure>
+  <figure><figcaption>Tablet 768 × 900</figcaption><iframe id="f768" src="./" width="768" height="900"></iframe></figure>
+</div>
+<script>
+  var y = +(new URLSearchParams(location.search).get('y') || 0);
+  document.querySelectorAll('iframe').forEach(function (f) {
+    f.addEventListener('load', function () {
+      setTimeout(function () { try { f.contentWindow.scrollTo(0, y); } catch (e) {} }, 700);
+    });
+  });
+</script>
+</body>
+</html>
